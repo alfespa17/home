@@ -47,7 +47,7 @@ jobs:
 
       - name: Build
         env:
-          VUEPRESS_BASE: ${{ github.event.repository.name == format('{0}.github.io', github.repository_owner) && '/' || format('/{0}/', github.event.repository.name) }}
+          VUEPRESS_BASE: /
         run: yarn build
 
       - name: Upload artifact
